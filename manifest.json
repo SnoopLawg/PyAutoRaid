@@ -14,6 +14,7 @@
     "dll_url": "https://github.com/SnoopLawg/PyAutoRaid/releases/download/v3.0.25-beta/RaidAutomationPlugin.dll",
     "sha256": "5a2d2c442b5634e9f1130f204fdb77907d9d9b0436f51bda8cabf488bcf4d8e9",
     "supported_game_versions": [
+      "12.00.0",
       "11.95.0",
       "11.80.0"
     ]
