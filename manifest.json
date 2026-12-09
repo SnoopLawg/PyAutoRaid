@@ -1,23 +1,23 @@
 {
   "schema": 1,
   "app": {
-    "latest": "3.0.24-beta",
-    "min_supported": "3.0.24-beta",
-    "url": "https://github.com/SnoopLawg/PyAutoRaid/releases/download/v3.0.24-beta/PyAutoRaid-3.0.24-beta.zip",
-    "sha256": "a0a9c0f7d60fd100f3a6cbb98115e39692dcaf0c770a9560270c62ea5c173bb1",
-    "setup_url": "https://github.com/SnoopLawg/PyAutoRaid/releases/download/v3.0.24-beta/PyAutoRaid-Setup-3.0.24-beta.exe",
-    "setup_sha256": "13823e7a9d6758c1a05565420b2ec31538771e4f4ce63f82ca04f58a2b72dfa6",
-    "setup_size": 36659859
+    "latest": "3.0.25-beta",
+    "min_supported": "3.0.25-beta",
+    "url": "https://github.com/SnoopLawg/PyAutoRaid/releases/download/v3.0.25-beta/PyAutoRaid-3.0.25-beta.zip",
+    "sha256": "c07677fe974bbc69169f7af20ee888236854a8f8cd80ae9fc35ed4f3265ab46b",
+    "setup_url": "https://github.com/SnoopLawg/PyAutoRaid/releases/download/v3.0.25-beta/PyAutoRaid-Setup-3.0.25-beta.exe",
+    "setup_sha256": "a62474572728b752a72e60a4ff17ba508720f38cf56f9976f7c25774c04de2c6",
+    "setup_size": 36677053
   },
   "mod": {
-    "latest": "2.15-bepinex",
-    "dll_url": "https://github.com/SnoopLawg/PyAutoRaid/releases/download/v3.0.24-beta/RaidAutomationPlugin.dll",
-    "sha256": "dff6e044e59a35eb952e514edeaa054a27dc8c407ea3779791cd909609131468",
+    "latest": "2.16-bepinex",
+    "dll_url": "https://github.com/SnoopLawg/PyAutoRaid/releases/download/v3.0.25-beta/RaidAutomationPlugin.dll",
+    "sha256": "5a2d2c442b5634e9f1130f204fdb77907d9d9b0436f51bda8cabf488bcf4d8e9",
     "supported_game_versions": [
       "11.95.0",
       "11.80.0"
     ]
   },
-  "notice": "PyAutoRaid 3.0.24-beta \u2014 built for Raid 11.95.0.",
+  "notice": "PyAutoRaid 3.0.25-beta \u2014 built for Raid 11.95.0.",
   "block_below_app": null
 }
